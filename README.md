@@ -28,103 +28,45 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[MercuryGate TMS](https://www.mercurygate.com/)**  
-  Cloud transportation management platform supporting multimodal transportation planning, execution, carrier management, tendering, optimization, and freight visibility.
-
-- **[AscendTMS](https://www.ascendtms.com/)**  
-  Transportation management platform designed for freight brokers, carriers, and logistics companies with load management, dispatch, accounting, and carrier operations.
-
-- **[Samsara](https://www.samsara.com/)**  
-  Connected operations platform combining fleet management, telematics, routing, driver workflows, compliance, and real-time transportation visibility.
-
-- **[project44](https://www.project44.com/)**  
-  Real-time transportation visibility platform providing shipment tracking, predictive ETAs, multimodal visibility, and supply-chain intelligence.
-
-- **[FourKites](https://www.fourkites.com/)**  
-  Real-time supply-chain visibility platform covering shipment tracking, predictive ETAs, carrier connectivity, appointment management, and logistics intelligence.
-
-- **[Shipwell](https://www.shipwell.com/)**  
-  Cloud TMS combining transportation planning, procurement, execution, shipment visibility, carrier management, and freight analytics.
-
-- **[Alvys](https://alvys.com/)**  
-  Transportation management platform for trucking and freight operations covering dispatch, accounting, driver management, load management, and workflow automation.
-
-- **[Tailwind TMS](https://www.tailwindtms.com/)**  
-  TMS designed for freight brokers and carriers with load management, dispatch, accounting, document management, and operational workflows.
-
-- **[Turvo](https://turvo.com/)**  
-  Collaborative cloud TMS connecting shippers, carriers, brokers, and logistics providers through real-time transportation workflows and visibility.
-
-- **[Oracle Transportation Management](https://www.oracle.com/scm/logistics/transportation-management/)**  
-  Enterprise TMS for transportation planning, execution, freight procurement, fleet management, logistics network optimization, and global transportation operations.
-
-- **[Descartes TMS](https://www.descartes.com/)**  
-  Transportation management and logistics platform covering routing, dispatch, carrier management, freight settlement, compliance, and multimodal transportation.
-
-- **[Uber Freight](https://www.uberfreight.com/)**  
-  Digital freight platform combining transportation management, brokerage, carrier capacity, freight procurement, visibility, and logistics technology.
-
-- **[SAP Transportation Management](https://www.sap.com/products/scm/transportation-management.html)**  
-  Enterprise transportation management platform integrated with the SAP supply-chain ecosystem for planning, execution, freight settlement, carrier management, and optimization.
-
-- **[Alpega TMS](https://www.alpegagroup.com/)**  
-  Transportation management platform supporting freight planning, execution, tendering, carrier collaboration, optimization, and transportation analytics.
-
-- **[3Gtms](https://www.3gtms.com/)**  
-  Transportation management platform focused on multimodal planning, rating, routing, carrier management, execution, and freight settlement.
-
-- **[Blue Yonder Transportation Management](https://blueyonder.com/)**  
-  Enterprise transportation planning and execution platform supporting transportation optimization, carrier management, freight procurement, and logistics orchestration.
-
-- **[Manhattan Active Transportation Management](https://www.manh.com/products/transportation-management)**  
-  Cloud-native transportation management platform covering planning, execution, carrier collaboration, optimization, and transportation visibility.
-
-- **[Trimble TMS / TMW Suite](https://transportation.trimble.com/)**  
-  Transportation management and fleet software ecosystem for carriers and shippers covering dispatch, planning, routing, driver operations, maintenance, and back-office processes.
+| Platform | Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[AscendTMS](https://www.ascendtms.com/)** | Cloud TMS for freight brokers, carriers, and 3PLs covering load management, dispatch, accounting, and carrier compliance. | Free tier available; paid plans start at **$69/user/month** (Basic), **$119/user/month** (Premium), **$149/user/month** (Pro). | **Free-forever plan** includes 2 users, core TMS dispatch, load tracking, truck search, and basic accounting; **30-day free trial** for Premium/Pro with no credit card required. |
+| **[Tailwind TMS](https://www.tailwindtms.com/)** | Web-based TMS for trucking companies and freight brokers with dispatch, billing, carrier vetting, and quoting workflows. | Starts at **$99/user/month** (Standard), **$159/user/month** (Pro), **$219/user/month** (Enterprise). | **30-day free trial** with full access to all features and no credit card required; no free-forever plan. |
+| **[Samsara](https://www.samsara.com/)** | Connected operations and telematics platform combining fleet GPS tracking, AI dashcams, driver workflows, and compliance. | Starts at **$27–$33/vehicle/month** for GPS tracking (or **$40–$60+/vehicle/month** with AI dashcams) + **$99–$148** upfront hardware unit fee (36-month contract). | **30-day free trial program** with physical evaluation hardware provided; returnable within 30 days without charge; no free-forever plan. |
+| **[Shipwell](https://www.shipwell.com/)** | Cloud TMS and logistics platform combining shipment execution, carrier quoting, tracking, and freight analytics. | Starts at **$1,000/month** for base freight management and automated rating modules. | No free-forever plan; **14-day guided trial sandbox** and interactive demo available upon consultation. |
+| **[Alvys](https://alvys.com/)** | Carrier and brokerage TMS platform with automated dispatch, billing, driver management, and EDI/API integrations. | Starts at **$183/month** for small carrier setups up to **$514/month** depending on load volume and user seats. | No free-forever plan; offers a **14-day guided trial / onboarding pilot** and interactive demo on request. |
+| **[MercuryGate TMS](https://www.mercurygate.com/)** | Enterprise multimodal TMS supporting transportation planning, multi-carrier execution, optimization, and freight settlement. | Starts at **$1,500/month** (or ~$20,000–$30,000/year deployment subscription based on freight spend). | No free-forever plan; provides **custom interactive sandbox demos** and guided evaluation sessions upon request. |
+| **[Descartes TMS](https://www.descartes.com/)** | Logistics and freight management platform featuring Descartes Aljex brokerage TMS and multimodal carrier routing. | Starts at **$699/month** (Descartes Aljex Essential plan, includes 5 users and unlimited shipments) to **$2,375/month** (Enterprise). | No free-forever plan; offers **scheduled interactive walkthroughs and guided test environment demos** upon request. |
+| **[Uber Freight](https://www.uberfreight.com/)** | Digital freight marketplace and TMS connecting shippers with carriers for instant quoting, tendering, and tracking. | **Pay-per-load transactional model** with real-time dynamic pricing (no mandatory recurring monthly platform subscription fee). | **Free-forever platform account** to search capacity, receive quotes, and manage shipments; costs apply only to booked freight. |
+| **[project44](https://www.project44.com/)** | Real-time supply-chain visibility platform providing predictive ETAs, multimodal shipment tracking, and carrier telemetry. | Starts at **$1,000–$2,500/month** (scaled by tracked shipment volume and transportation modes). | No free-forever plan; provides **guided proof-of-concept evaluations and interactive sandbox demos** upon sales consultation. |
+| **[FourKites](https://www.fourkites.com/)** | Supply-chain visibility platform offering real-time tracking, predictive ETAs, carrier connectivity, and yard management. | Starts at **$1,200–$2,500/month** depending on shipment volume, transport modes, and integration scope. | **CarrierLink free-forever portal** for small carriers/brokers to share load updates; **14-day to 30-day guided pilot** for enterprise evaluations. |
+| **[Turvo](https://turvo.com/)** | Collaborative TMS network connecting shippers, logistics providers, and carriers with real-time transportation workflows. | Starts at **$5,000/month** for collaborative TMS mid-market deployments. | No free-forever plan; offers **guided proof-of-concept sandboxes and interactive demos** upon enterprise sales engagement. |
+| **[Oracle Transportation Management (OTM)](https://www.oracle.com/scm/logistics/transportation-management/)** | Cloud enterprise TMS for transportation planning, procurement, execution, fleet management, and logistics optimization. | Starts at **$50,000/year** (cloud subscription pricing based on freight under management or user tiers). | **Oracle Cloud 30-day free trial** with $300 cloud credits; custom guided OTM sandbox environments during enterprise evaluation; no free-forever plan. |
+| **[SAP Transportation Management](https://www.sap.com/products/scm/transportation-management.html)** | Enterprise transportation management platform integrated with SAP S/4HANA for planning, execution, and freight settlement. | Starts at **$50,000–$100,000/year** based on annual freight spend, user count, and cloud deployment edition. | No free-forever plan; provides **guided SAP Business Technology Platform test sandboxes and custom enterprise demos** during evaluation. |
+| **[Alpega TMS](https://www.alpegagroup.com/)** | Modular transportation management platform supporting tendering, freight execution, carrier collaboration, and analytics. | Starts at **$2,500/month** (or ~$30,000–$50,000/year) based on active transportation modules and shipment volume. | No free-forever plan; offers a **14-day guided proof-of-concept and tailored demo** upon sales request. |
+| **[3Gtms](https://www.3gtms.com/)** | Multimodal TMS platform providing dynamic routing, rating, carrier management, and freight audit & payment. | Starts at **$1,500–$3,000/month** (or ~$20,000–$40,000/year based on freight volume). | No free-forever plan; offers **guided sandbox demos and customized evaluation sessions** upon request. |
+| **[Blue Yonder Transportation Management](https://blueyonder.com/)** | Enterprise transportation planning and execution platform with end-to-end logistics network optimization. | Starts at **$75,000/year** for enterprise cloud deployment subscriptions. | No free-forever plan; offers **enterprise demonstration sandboxes and scoped pilot programs** through solution architects. |
+| **[Manhattan Active Transportation Management](https://www.manh.com/products/transportation-management)** | Cloud-native TMS delivering transportation planning, execution, carrier management, and real-time visibility. | Starts at **$60,000/year** for enterprise cloud subscriptions. | No free-forever plan; provides **customized enterprise sandbox demonstrations** and technical discovery sessions upon request. |
+| **[Trimble TMS / TMW Suite](https://transportation.trimble.com/)** | Comprehensive trucking and fleet software suite covering dispatch, operations, fleet maintenance, and driver workflows. | Starts at **$500/month** for modular dispatch tools (or ~$60,000+/year for enterprise TMW.Suite installations). | No free-forever plan; provides **customized live product demos and guided trial pilots** upon sales consultation. |
 
 ### Additional Notable SaaS / Hosted Options
 
-- **[E2open Transportation Management](https://www.e2open.com/)**  
-  Supply-chain platform supporting transportation planning, execution, carrier collaboration, and global logistics management.
-
-- **[McLeod Software](https://www.mcleodsoftware.com/)**  
-  Transportation management software for carriers and brokers covering dispatch, accounting, driver management, fleet operations, and freight workflows.
-
-- **[Kuebix](https://www.kuebix.com/)**  
-  Cloud transportation management platform offering freight planning, rate management, carrier connectivity, transportation procurement, and analytics.
-
-- **[FreightPOP](https://www.freightpop.com/)**  
-  Transportation management platform for shipment planning, freight execution, carrier management, tracking, and transportation analytics.
-
-- **[Logistically](https://www.logisticallyinc.com/)**  
-  Transportation management and freight technology platform focused on transportation execution, visibility, carrier management, and freight workflows.
-
-- **[DAT iQ / DAT Freight & Analytics](https://www.dat.com/)**  
-  Freight-data ecosystem providing market intelligence, rates, capacity information, and analytics for transportation planning and procurement.
-
-- **[Locus](https://locus.sh/)**  
-  AI-powered logistics optimization platform covering route optimization, dispatch, last-mile transportation, delivery planning, and logistics orchestration.
-
-- **[Bringg](https://www.bringg.com/)**  
-  Last-mile delivery management platform supporting delivery planning, dispatch, carrier orchestration, tracking, and customer delivery experiences.
-
-- **[DispatchTrack](https://www.dispatchtrack.com/)**  
-  Delivery management and route optimization platform for planning, dispatch, tracking, and proof of delivery.
-
-- **[Onfleet](https://onfleet.com/)**  
-  Last-mile delivery management platform providing route optimization, dispatch, driver workflows, tracking, and proof of delivery.
-
-- **[OptimoRoute](https://optimoroute.com/)**  
-  Route planning and optimization platform for delivery and field-service transportation operations.
-
-- **[Transporeon](https://www.transporeon.com/)**  
-  Transportation network and logistics platform connecting shippers and carriers for procurement, execution, visibility, and freight management.
-
-- **[Shippeo](https://www.shippeo.com/)**  
-  Real-time transportation visibility platform providing multimodal shipment tracking and predictive ETA intelligence.
-
-- **[Overhaul](https://over-haul.com/)**  
-  Supply-chain visibility and security platform combining real-time tracking, risk monitoring, and logistics intelligence.
+| Platform | Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Onfleet](https://onfleet.com/)** | Last-mile delivery management platform featuring automated route optimization, driver dispatch, and real-time tracking. | Starts at **$619/month** (Launch plan, includes 2,500 tasks; $0.26/task overage) and **$1,349/month** (Scale, 5,000 tasks). | **14-day free trial** with full access to features (no credit card required); no free-forever plan. |
+| **[OptimoRoute](https://optimoroute.com/)** | Route planning and optimization platform for delivery fleets and field service operations with live tracking and dispatch. | Starts at **$39/driver/month** (Lite, up to 700 orders) and **$49/driver/month** (Pro, up to 1,000 orders). | **30-day free trial** with Pro feature access (up to 250 orders per route optimization, no credit card required); no free-forever plan. |
+| **[FreightPOP](https://www.freightpop.com/)** | Shipping and TMS platform with rate shopping, multi-carrier dispatch, tracking, and freight invoice auditing. | Free tier available; paid plans start at **$250–$350/month** based on shipment volume. | **Free-forever plan** includes 1 user, up to 100 quotes, and 50 shipments/month; no credit card required. |
+| **[Kuebix](https://www.kuebix.com/)** | Cloud TMS offering freight rate comparison, carrier booking, tracking, and analytics for shippers and 3PLs. | Starts at **$69/month** (OnKue SMB, 1 user, 100 quotes) and **$253/month** (5 users, 400 quotes); custom quote for Enterprise. | **30-day free trial** on paid SMB tiers (and historic basic free single-carrier entry tier); no credit card required. |
+| **[Logistically](https://www.logisticallyinc.com/)** | Transportation management system for 3PLs, freight brokers, and shippers with automated rating and dispatch. | Starts at **$330/month** (includes unlimited users, customers, and shipping locations). | No free-forever plan; provides a **14-day guided trial and interactive live demo** on request. |
+| **[DAT iQ / DAT One](https://www.dat.com/)** | Freight market intelligence, rate analytics, and load board network for carrier capacity and load planning. | Starts at **$49–$59/user/month** (DAT One Standard) up to **$180–$450+/month** for Pro, Select, and Office tiers. | **Free-forever basic account** on DAT One app with limited load board search and view-only posts; periodic **14-day to 30-day promotional free trials** for paid tiers. |
+| **[Locus](https://locus.sh/)** | AI-driven logistics decision platform for automated route planning, dispatch management, and delivery tracking. | Starts at **$500/month** (scaled by vehicle count and monthly order volume). | No free-forever plan; provides a **14-day trial / QuickStart pilot** and interactive demo upon consultation. |
+| **[Bringg](https://www.bringg.com/)** | Unified delivery management and carrier orchestration platform for enterprise retailers and logistics providers. | Starts at **$1,500/month** based on delivery volume and integrated carrier networks. | No free-forever plan; offers **scheduled enterprise demos and scoped proof-of-concept pilots** on request. |
+| **[DispatchTrack](https://www.dispatchtrack.com/)** | Last-mile logistics platform providing route optimization, real-time dispatch, proof of delivery, and customer notifications. | Starts at **$75/driver/month** (or ~$250/month minimum base fleet deployment). | No free-forever plan; offers **scheduled 1-on-1 live product demos and guided sandbox pilots** for qualified fleets. |
+| **[Transporeon](https://www.transporeon.com/)** | Cloud logistics network and transportation platform connecting shippers, forwarders, and carriers for tendering and tracking. | Free tier for carrier bidding; paid Carrier Premium starts at **€29.90 (~$33)/month**; shipper enterprise TMS starts at **~$2,000/month**. | **Free-forever Carrier account** for basic freight bidding; **30-day free trial** for Carrier Premium; guided shipper enterprise demos on request. |
+| **[Shippeo](https://www.shippeo.com/)** | Real-time multimodal transportation visibility platform with machine-learning predictive ETAs and carbon tracking. | Starts at **$1,200/month** (or ~$15,000/year annual subscription based on tracked volume). | No free-forever plan; offers **scheduled interactive demos and guided pilot evaluations** for enterprise shippers. |
+| **[Overhaul](https://over-haul.com/)** | Real-time supply chain visibility and risk management platform providing multimodal monitoring and security alerts. | Starts at **$2,500/month** (or ~$30,000–$60,000/year based on monitored cargo volume and risk profile). | No free-forever plan; provides **customized risk assessment walkthroughs and proof-of-concept pilots** upon sales request. |
+| **[E2open Transportation Management](https://www.e2open.com/)** | Global supply chain management platform covering multimodal transportation planning, procurement, and execution. | Starts at **$549/year** (carrier marketplace network tier) up to enterprise custom quotes. | No free-forever plan; offers **guided product demos and solution scoping sessions** upon request. |
+| **[McLeod Software](https://www.mcleodsoftware.com/)** | Transportation management software for carriers and brokers covering dispatch, operations, and freight workflows. | Starts at **$500–$1,500/month** (or ~$25,000+ upfront licensing and deployment for full on-prem/hosted suites). | No free-forever plan; offers **customized live product walkthroughs and system demos** upon request. |
 
 ## Open-Source GitHub Projects
 
